@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Using Theme.Material3 from the Compose BOM which is already included -->
+    <style name="Theme.FinMate" parent="android:Theme.Material">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+
+    <style name="Theme.FinMate.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#00C853</item>
+        <item name="postSplashScreenTheme">@style/Theme.FinMate</item>
+    </style>
+</resources>

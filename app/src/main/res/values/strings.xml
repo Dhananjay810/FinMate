@@ -1,0 +1,48 @@
+<!-- res/values/strings.xml -->
+<!-- All text strings in one place — good practice for localization -->
+
+<resources>
+    <string name="app_name">FinMate</string>
+    <string name="tagline">Your personal finance companion</string>
+
+    <!-- Home Screen -->
+    <string name="total_balance">Total Balance</string>
+    <string name="income">Income</string>
+    <string name="expense">Expense</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="no_transactions">No transactions yet</string>
+    <string name="add_first_transaction">Tap + to add your first entry</string>
+
+    <!-- Transaction Screen -->
+    <string name="transactions">Transactions</string>
+    <string name="search_hint">Search transactions…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_income">Income</string>
+    <string name="filter_expense">Expense</string>
+
+    <!-- Add/Edit Screen -->
+    <string name="add_transaction">Add Transaction</string>
+    <string name="edit_transaction">Edit Transaction</string>
+    <string name="title_hint">e.g. Lunch at cafe</string>
+    <string name="amount_hint">0.00</string>
+    <string name="note_hint">Any extra details…</string>
+    <string name="save">Save Transaction</string>
+    <string name="update">Update Transaction</string>
+    <string name="delete">Delete</string>
+
+    <!-- Goals Screen -->
+    <string name="goals">Goals &amp; Challenges</string>
+    <string name="no_goals">No goals yet</string>
+    <string name="add_first_goal">Tap + to set your first savings goal</string>
+    <string name="add_money">+ Add Money</string>
+    <string name="goal_completed">✅ Done</string>
+
+    <!-- Insights Screen -->
+    <string name="insights">Insights</string>
+    <string name="savings_rate">Savings Rate</string>
+    <string name="top_category">Top Spending Category</string>
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="smart_tip">💬 Smart Tip</string>
+    <string name="no_data">No data yet</string>
+    <string name="add_transactions_for_insights">Add some transactions to see insights</string>
+</resources>
